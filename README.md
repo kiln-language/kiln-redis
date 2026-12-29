@@ -30,3 +30,19 @@ A password is only sent without TLS to this computer (`localhost`, `127.x.x.x`, 
 `rediss://`, or set `RedisOptions.allowCleartext` for a network you trust.
 
 Not there yet: cluster redirection, sentinel, sharded publish/subscribe, Unix sockets, reconnecting.
+
+## Installing
+
+    kiln add redis
+
+needs Kiln (https://github.com/kiln-language/kiln).
+
+## Tests
+
+    bash tests/run.sh [compiler]
+
+runs them against a fake server on this computer; no Redis is needed.
+
+## License
+
+Mozilla Public License 2.0, see [LICENSE](LICENSE).
